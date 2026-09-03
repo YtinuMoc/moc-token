@@ -1,0 +1,4 @@
+# Ytinu MOC — Blockchain Integration Specification (pasted by Marcus 2026-09-04)
+Token MOC / "MOC Coin" · BNB Smart Chain mainnet · chain 56 (0x38) · BEP-20 · gas BNB · DEX PancakeSwap · explorer BscScan.
+Foundation Pass stays on Base (8453) — separate asset system. Contract address = canonical config `NEXT_PUBLIC_MOC_CONTRACT_ADDRESS`, NEVER guessed or searched by ticker; validate name/symbol/decimals from the contract. Wallet: require chainId 56, switch UX, balanceOf from the official contract, bigint math, blockchain is the source of truth, DB only caches. No secrets in the frontend. Build order: config → wallet → MOC reads → transactions → UX. STOP before deploy if the address is not in the env.
+(Full text as pasted lives in the chat of 2026-09-04; this file is the project's pointer. The authoritative address is still owed.)

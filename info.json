@@ -1,0 +1,12 @@
+{
+  "name": "MocCoin",
+  "symbol": "MOC",
+  "type": "BEP20",
+  "decimals": 18,
+  "id": "0xd83f41bdd213a6e1ace52d054e65ac2bd9b4ecd3",
+  "website": "https://ytinucity.com",
+  "description": "MOC Coin — the currency of Ytinu City. Contribution-earned, not speculative.",
+  "explorer": "https://bscscan.com/token/0xd83f41bdd213a6e1ace52d054e65ac2bd9b4ecd3",
+  "status": "active",
+  "links": [{"name": "github", "url": "https://github.com/YtinuMoc/moc-token"}]
+}
